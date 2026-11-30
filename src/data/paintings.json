@@ -1,0 +1,34 @@
+[
+  {
+    "id": "p-06",
+    "slug": "novoskoltsev-last-minutes",
+    "title": "Последние минуты митрополита Филиппа",
+    "author": "А. Новоскольцев",
+    "roomId": "room-1",
+    "imageUrl": "/images/paintings/p-06.webp"
+  },
+  {
+    "id": "p-29",
+    "slug": "venig-ivan-and-nurse",
+    "title": "Иван Грозный и его мамка",
+    "author": "Вениг",
+    "roomId": "room-1",
+    "imageUrl": "/images/paintings/p-29.webp"
+  },
+  {
+    "id": "p-36",
+    "slug": "schwartz-shibanov",
+    "title": "Посол князя Курбского Василий Шибанов перед Иваном Грозным",
+    "author": "Шварц",
+    "roomId": "room-1",
+    "imageUrl": "/images/paintings/p-36.webp"
+  },
+  {
+    "id": "p-48",
+    "slug": "makovsky-death-of-ivan",
+    "title": "Смерть Ивана Грозного",
+    "author": "К. Маковский",
+    "roomId": "room-1",
+    "imageUrl": "/images/paintings/p-48.webp"
+  }
+]

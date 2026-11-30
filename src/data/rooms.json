@@ -1,0 +1,37 @@
+[
+  {
+    "id": "room-1",
+    "slug": "threshold",
+    "name": "Порог времени",
+    "order": 1,
+    "unlockedBy": []
+  },
+  {
+    "id": "room-2",
+    "slug": "face-of-epoch",
+    "name": "Лицо эпохи",
+    "order": 2,
+    "unlockedBy": ["task-01"]
+  },
+  {
+    "id": "room-3",
+    "slug": "voices-of-past",
+    "name": "Голоса прошлого",
+    "order": 3,
+    "unlockedBy": ["task-02"]
+  },
+  {
+    "id": "room-4",
+    "slug": "court-of-history",
+    "name": "Суд истории",
+    "order": 4,
+    "unlockedBy": ["task-03"]
+  },
+  {
+    "id": "room-5",
+    "slug": "last-witness",
+    "name": "Последний свидетель",
+    "order": 5,
+    "unlockedBy": ["task-04"]
+  }
+]
