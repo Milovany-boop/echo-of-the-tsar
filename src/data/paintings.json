@@ -1,34 +1,28 @@
 [
-  {
-    "id": "p-06",
-    "slug": "novoskoltsev-last-minutes",
-    "title": "Последние минуты митрополита Филиппа",
-    "author": "А. Новоскольцев",
-    "roomId": "room-1",
-    "imageUrl": "/images/paintings/p-06.webp"
-  },
-  {
-    "id": "p-29",
-    "slug": "venig-ivan-and-nurse",
-    "title": "Иван Грозный и его мамка",
-    "author": "Вениг",
-    "roomId": "room-1",
-    "imageUrl": "/images/paintings/p-29.webp"
-  },
-  {
-    "id": "p-36",
-    "slug": "schwartz-shibanov",
-    "title": "Посол князя Курбского Василий Шибанов перед Иваном Грозным",
-    "author": "Шварц",
-    "roomId": "room-1",
-    "imageUrl": "/images/paintings/p-36.webp"
-  },
-  {
-    "id": "p-48",
-    "slug": "makovsky-death-of-ivan",
-    "title": "Смерть Ивана Грозного",
-    "author": "К. Маковский",
-    "roomId": "room-1",
-    "imageUrl": "/images/paintings/p-48.webp"
-  }
+  { "id": "p-06", "slug": "novoskoltsev", "title": "Последние минуты митрополита Филиппа", "author": "А. Новоскольцев", "roomId": "I", "imageUrl": "/images/paintings/p-06.jpg" },
+  { "id": "p-29", "slug": "venig-mamka", "title": "Иван Грозный и его мамка", "author": "Вениг", "roomId": "I", "imageUrl": "/images/paintings/p-29.jpg" },
+  { "id": "p-36", "slug": "schwartz-shibanov", "title": "Посол князя Курбского Василий Шибанов", "author": "Шварц", "roomId": "I", "imageUrl": "/images/paintings/p-36.jpg" },
+  { "id": "p-48", "slug": "makovsky-death", "title": "Смерть Ивана Грозного", "author": "К. Маковский", "roomId": "I", "imageUrl": "/images/paintings/p-48.jpg" },
+
+  { "id": "p-01", "slug": "repin-son", "title": "Иван Грозный и сын его Иван", "author": "И. Репин", "roomId": "II", "imageUrl": "/images/paintings/p-01.jpg" },
+  { "id": "p-02", "slug": "schwartz-son", "title": "Иван Грозный у тела убитого сына", "author": "Шварц", "roomId": "II", "imageUrl": "/images/paintings/p-02.jpg" },
+  { "id": "p-43", "slug": "nevreva-melent", "title": "Василиса Мелентьевна и Иван Грозный", "author": "Неврев", "roomId": "II", "imageUrl": "/images/paintings/p-43.jpg" },
+  { "id": "p-27", "slug": "schwartz-hunt", "title": "Иван Грозный на соколиной охоте", "author": "Шварц", "roomId": "II", "imageUrl": "/images/paintings/p-27.jpg" },
+
+  { "id": "p-05", "slug": "nevreva-conchina", "title": "Кончина митрополита Филиппа", "author": "Неврев", "roomId": "III", "imageUrl": "/images/paintings/p-05.jpg" },
+  { "id": "p-07", "slug": "turlygin-filip", "title": "Митрополит Филипп обличает Ивана Грозного", "author": "Турлыгин", "roomId": "III", "imageUrl": "/images/paintings/p-07.jpg" },
+  { "id": "p-09", "slug": "sedov-skuratov", "title": "Иван Грозный и Малюта Скуратов", "author": "Седов", "roomId": "III", "imageUrl": "/images/paintings/p-09.jpg" },
+  { "id": "p-14", "slug": "nevreva-gvozdev", "title": "Смерть князя Гвоздева", "author": "Неврев", "roomId": "III", "imageUrl": "/images/paintings/p-14.jpg" },
+  { "id": "p-35", "slug": "makovsky-repnin", "title": "Князь Репнин на пиру", "author": "К. Маковский", "roomId": "III", "imageUrl": "/images/paintings/p-35.jpg" },
+
+  { "id": "p-20", "slug": "geller-saolos", "title": "Иоанн Грозный и юродивый Никола Салос", "author": "Геллер", "roomId": "IV", "imageUrl": "/images/paintings/p-20.jpg" },
+  { "id": "p-21", "slug": "myasoedov-saolos", "title": "Иван Грозный в келье псковского старца Николы", "author": "Мясоедов", "roomId": "IV", "imageUrl": "/images/paintings/p-21.jpg" },
+  { "id": "p-18", "slug": "pleshanov-silvestr", "title": "Иоанн Грозный и иерей Сильвестр", "author": "Плешанов", "roomId": "IV", "imageUrl": "/images/paintings/p-18.jpg" },
+  { "id": "p-19", "slug": "lebedev-zemsky", "title": "Иоанн IV открывает первый Земский собор", "author": "Лебедев", "roomId": "IV", "imageUrl": "/images/paintings/p-19.jpg" },
+  { "id": "p-46", "slug": "maimon-shima", "title": "Митрополит посвящает Иоанна Грозного в схиму", "author": "Маймон", "roomId": "IV", "imageUrl": "/images/paintings/p-46.jpg" },
+
+  { "id": "p-11", "slug": "lebedev-ivan", "title": "Иван Грозный", "author": "Лебедев", "roomId": "V", "imageUrl": "/images/paintings/p-11.jpg" },
+  { "id": "p-12", "slug": "vasnetsov-ivan", "title": "Царь Иван Васильевич Грозный", "author": "Васнецов", "roomId": "V", "imageUrl": "/images/paintings/p-12.jpg" },
+  { "id": "p-22", "slug": "ryabushkin-ivan", "title": "Иоанн Грозный с приближенными", "author": "Рябушкин", "roomId": "V", "imageUrl": "/images/paintings/p-22.jpg" },
+  { "id": "p-49", "slug": "rass-copy", "title": "Копия Адольфа Расса", "author": "А. Расс", "roomId": "V", "imageUrl": "/images/paintings/p-49.jpg" }
 ]
